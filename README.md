@@ -13,12 +13,12 @@
 Unzip, then select the `.xdf` in TunerPro. Use only the file that matches your own OS ID. Keep an untouched copy of your
 original read. **Not validated on a running truck. Use at your own risk.**
 
-## Revision 2
+## Checks
 
 Checked the 15189044 file against 6 distinct 15189044 reads: no lint errors, no value outside its own limits, and all five
 calibration checksum definitions match. Removed outdated notes about selector bytes and corrected the rpm-axis description.
-**Open item:** about 30 tables carry fixed 200 rpm axis labels that differ from the stored rpm axis above 3000 rpm. They have
-not been verified against the firmware, so treat high-rpm columns on those tables with care.
+**Revision 3:** all 30 tables with fixed 200 rpm labels were traced in the OS 15189044 program code and use a fixed 200 rpm step, so their labels are correct. C1801 and C1802 are only read up to 4000 rpm. This was not separately
+checked on the other OS IDs, and nothing is validated on a running truck.
 
 ## Credits and removal
 
