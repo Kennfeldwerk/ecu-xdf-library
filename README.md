@@ -13,6 +13,13 @@
 Unzip, then select the `.xdf` in TunerPro. Use only the file that matches your own OS ID. Keep an untouched copy of your
 original read. **Not validated on a running truck. Use at your own risk.**
 
+## Revision 2
+
+Checked the 15189044 file against 6 distinct 15189044 reads: no lint errors, no value outside its own limits, and all five
+calibration checksum definitions match. Removed outdated notes about selector bytes and corrected the rpm-axis description.
+**Open item:** about 30 tables carry fixed 200 rpm axis labels that differ from the stored rpm axis above 3000 rpm. They have
+not been verified against the firmware, so treat high-rpm columns on those tables with care.
+
 ## Credits and removal
 
 Original XDF: developed by iMob Racing; starter file by G-Body (pcmhacking.net). Ports and additions are modifications of
